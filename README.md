@@ -19,7 +19,7 @@ Projet réalisé dans le cadre du laboratoire 5 (Git, CI/CD, conteneurs) du cour
 ## Installation et lancement en local
 
 ```bash
-git clone https://github.com/<votre-compte>/ue19-lab-05.git
+git clone https://github.com/Q240103/ue19-lab-05.git
 cd ue19-lab-05
 python -m venv .venv
 source .venv/bin/activate      # Windows : .venv\Scripts\activate
